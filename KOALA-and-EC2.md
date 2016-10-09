@@ -76,3 +76,104 @@ In this example a new keypair **new_key_useast** is created.
 When the new keypair is created, a small window appears. Inside this window you can see the private key. You need to save this private key by yourself. Copy it into a new file and adjust the permissions for this file with **chmod 600 filename**.
 
 ![Secret key](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial7_keypair3_secret_key.png)
+
+## Security Groups
+
+Instances need to be assigned to a security group. You can create new security groups and erase existing groups inside the **Groups** window.
+
+![Create new security group](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial11_security_group.png)
+
+Inside every security group you can define what ports for which protocols shall be open. This is the configuration of your instances firewall. If you want to log into your instances via SSH, you need to open port 22 (TCP). If you want to create a web server in the cloud, you need to open at least port 80 (TCP).
+
+![Check and modify the rules of the security group](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial12_security_group_rules.png)
+
+## Images
+
+When using cloud infrastructures that use [Eucalyptus](https://github.com/eucalyptus/eucalyptus), [Nimbus](https://github.com/nimbusproject/nimbus) or [OpenNebula](https://github.com/OpenNebula/one), you can use the **Images** windows to check the images available inside the active region.
+
+When using [Amazon EC2](http://aws.amazon.com/ec2/) we are tortured here by a disadvantage of the EC2 API. Amazon provides no ability to filter the returned list of images on the server side, so you always have to get the whole list or a list of images where you already know the image IDs. The list of all images contains far more than 1000 images. Fetching and processing the whole list of images needs some seconds and this leads to a timeout of the Google App Engine.
+
+When using a Private Cloud with [Eucalyptus](https://github.com/eucalyptus/eucalyptus), [Nimbus](https://github.com/nimbusproject/nimbus) or [OpenNebula](https://github.com/OpenNebula/one) it is no problem to fetch a list of all images because inside a Private Cloud will never be as many images as Amazon stores.
+
+As workaround, when using [Amazon EC2](http://aws.amazon.com/ec2/), a list of favorite AMIs can be created by yourself in this window and used to check these images and start instances. This issue is annoying but not dramatic because in most use cases you work with a small choice of images you already know for most of the time.
+
+![Create image favorites](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial5_create_favorites.png)
+
+In this example a few images in the region EC2 US East are stored as favorites.
+
+![Several image favorites](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial6_several_favorites.png)
+
+With the icons in the first columns of the table, instances can be started and fravorites can be erased from this list.
+
+## Start Instances
+
+When one or more instances shall be started from an image, lots of information are important.
+
+You have to decide, how many Instances shall be started and if you prefer a specific availability zone. If you don't choose an availability zone, Amazon will decide for you. At this point you need to set the keypair and the security group too. Also the instance type is important. The instance types are equiped with a different ammount of virtual CPU cores, main memory and storage. The decision of using 64-Bit or 32-Bit architecture is already defined by the image itself. Don't forget the money when using a Public Cloud like Amazon EC2. The instancey types differ in the price per hour too.
+
+![Start instance](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial9_start_image.png)
+
+## Instances
+
+After you started at least a single instance, you can see inside the **Instances** window all information about your instances.
+
+- Reservation ID
+- Instance ID
+- Filesystem/Kernel/Ramdisk image
+- Availability Zone
+- Keypair
+- Public DNS
+- Private DNS
+- Launch Time
+- ...
+
+![Running instance](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial13_running_instance.png)
+
+Inside this window you can also start another instance with the same key data with just a single click. You can also reboot, stop and terminate your instances. Also the console output can be checked.
+
+![Check console output](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial14_console_output.png)
+
+## Elastic IPs
+
+Instances get a public (internal) and a private (external) DNS name automatically, when they are created. If an instance is terminated, the public and private DNS names both are lost.
+
+For implementing sustainable services it is mandatory to use elastic **IPs** that can be associated to instances and disassociated at any time. The IPs window shows a table of the elastic IPs that have already been created by you. It is easy inside this windows to create more elastic IPs and to release them.
+
+
+![Elastic IPs](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial10_elastic_ips.png)
+
+In this example an elastic IP is associated to the instance we created before. In this window you can decide what instance of you inside this region shall be associated to the elastic IP.
+
+![Associate IP with instance](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial18_attach_elastic_ip.png)
+
+After the elastic IP is associated to the instance the **IPs** windows makes it easy to disassociate it as well.
+
+![Disassociate IP from instance](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial19_attached_elastic_ip_to_instance.png)
+
+## EBS Volumes
+
+Data stored inside instances is not sustainable. After the termination of an instance, its data is lost. Therefore, important data in the cloud need to be stored inside Elastic Block Store (EBS) volumes. Inside the **Volumes** window you can create new volumes and erase existing volumes. A volume can be attached to a single instance and remapped at any time. Using a volume is equal to the work with an unformated block storage device. Volumes can be equiped with any filesystem.
+
+
+![EBS volumes](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial15_EBS_volumes.png)
+
+It is possible to attach volumes to instances and decide which device the volume shall be inside the instance. Volumes can only be attached to instances that run inside the same availability zone and region.
+
+http://koalacloud.googlecode.com/svn/trunk/tutorial/images/smaller/_small.png
+
+![Attach EBS volume](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial16_attach_EBS_volumes.png)
+
+In the **Volumes** window you can check which volumes are attached to which instances and detach them. In this example, a volume with 5 GB is attached to the instance we created before. Both are inside the availability zone **us-east-1d** which is inside the region EC2 US East.
+
+![Attached volume](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial17_attached_EBS_volume.png)
+
+## Snapshots
+
+Inside the **Volumes** window you can also create snapshots of your volumes.
+
+![Crate snapshot](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial20_create_snapshot_volume.png)
+
+The snapshots can be checked and erased inside the **Snapshots** window.
+
+
+![Created snapshots](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial21_snapshot_created.png)
