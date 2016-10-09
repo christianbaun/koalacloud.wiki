@@ -1,6 +1,6 @@
 [KOALA](http://koalacloud.appspot.com) can run inside a Private Cloud PaaS with [AppScale](https://github.com/AppScale/appscale).
 
-This tutorial shows how to start AppScale 1.4 inside EC2 and upload KOALA into the AppScale PaaS.
+This tutorial from **April 2011** shows how to start AppScale 1.4 inside EC2 and upload KOALA into the AppScale PaaS.
 
 # What AppScale is
 
