@@ -9,7 +9,7 @@ Welcome to the KOALA Cloud Manager. These Wiki-Pages can help you with your firs
 - [KOALA inside AppScale 1.3](https://github.com/christianbaun/koalacloud/wiki/KOALA-inside-AppScale-1.3)
 - [KOALA inside typhoonAE 0.1.5](https://github.com/christianbaun/koalacloud/wiki/KOALA-inside-typhoonAE-0.1.5)
 
-** Attention: These documentation is mainly from the years 2010/2011.** 
+**Attention: This documentation is mainly from the years 2010/2011. It is in many aspects out of date.** 
 
 ## Some Facts
 
