@@ -1,18 +1,20 @@
 [KOALA](http://koalacloud.appspot.com) can run inside a Private Cloud PaaS with [AppScale](https://github.com/AppScale/appscale).
 
-This tutorial shows how to start AppScale 1.3 inside EC2 and upload KOALA into the AppScale PaaS.
+This tutorial from **September 2010** shows how to start AppScale 1.3 inside EC2 and upload KOALA into the AppScale PaaS.
 
 # What AppScale is
 
 AppScale is a platform that allows users to deploy and host their own Google App Engine applications. AppScale executes automatically over [Amazon EC2](http://aws.amazon.com/ec2/) and [Eucalyptus](https://github.com/eucalyptus/eucalyptus) as well as [Xen](http://www.xen.org) and [KVM](http://www.linux-kvm.org) and supports both the python and java Google App Engine platforms.
 
-## Installation of AppScale and KOALA
+# Installation of AppScale and KOALA
 
 At first you neet do install the [AppScale Tools](https://github.com/AppScale/appscale-tools/).
 
 Pack the KOALA sourcecode into a tar.gz
 
-`$ cd koalacloud $ tar -cvzf koalacloud.tar.gz . --exclude=tutorial $ mv koalacloud.tar.gz ../`
+    $ cd koalacloud 
+    $ tar -cvzf koalacloud.tar.gz . --exclude=tutorial 
+    $ mv koalacloud.tar.gz ../
 
 Start AppScale PaaS inside EC2 (this needs some time).
 
@@ -22,7 +24,6 @@ Start AppScale PaaS inside EC2 (this needs some time).
     ... lots of output here ...
 
     Head node successfully created at ec2-204-236-248-30.compute-1.amazonaws.com. 
-  
     It is now starting up voldemort via the command line arguments given. 
     Killing and starting server at ec2-204-236-248-30.compute-1.amazonaws.com 
     Please wait for the controller to finish pre-processing tasks.
@@ -33,14 +34,15 @@ Start AppScale PaaS inside EC2 (this needs some time).
 
     The new administrator password must be at least six characters long and can include 
     non-alphanumeric characters. 
-    Enter your new password: **secret**  
-    Enter again to verify: **secret**  
+    Enter your new password: ***secret***  
+    Enter again to verify: ***secret***
     Please wait for AppScale to prepare your machines for use. 
     Spawning up 1 virtual machines 
     Copying over needed files and starting the AppController on the other VMs 
     Starting up Voldemort on the head node 
     Done starting up AppScale, now in heartbeat mode 
     Run instances: UserAppServer is at ec2-204-236-248-30.compute-1.amazonaws.com
+
     Your user account has been created successfully. 
     Uploading koalacloud... 
     We have reserved the name koalacloud for your application. 
@@ -76,7 +78,7 @@ After your successful login, you can switch back to KOALA.
 
 ![AppScale login page](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial_koala_appscale_4_login_successful.png)
 
-KOALA is ready for work now. At least you need to import your credentials which is described here.
+KOALA is ready for work now. At least you need to import your credentials which is described [here](https://github.com/christianbaun/koalacloud/wiki/KOALA-and-EC2).
 
 ![Login successful](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial_koala_appscale_5_start_working.png)
 
@@ -94,25 +96,23 @@ You can check the AppScale instances also with the command appscale-describe-ins
 
 
     $ appscale-describe-instances --keyname appscaletest 
-
     Status of node at ec2-204-236-248-30.compute-1.amazonaws.com: 
-    Currently using 2.1 Percent CPU and 12.43 Percent Memory 
-    Database is at ec2-204-236-248-30.compute-1.amazonaws.com
-    Hosting the following apps: koalacloud 
-    Current State: Done starting up AppScale, now in heartbeat mode 
-    
+        Currently using 2.1 Percent CPU and 12.43 Percent Memory 
+        Database is at ec2-204-236-248-30.compute-1.amazonaws.com
+        Hosting the following apps: koalacloud 
+        Current State: Done starting up AppScale, now in heartbeat mode 
     Status of node at ec2-184-72-173-167.compute-1.amazonaws.com: 
-    Currently using 1.4 Percent CPU and 14.37 Percent Memory 
-    Database is at ec2-184-72-173-167.compute-1.amazonaws.com 
-    Hosting the following apps: koalacloud 
-    Current State: Preparing to run AppEngine apps if needed
+        Currently using 1.4 Percent CPU and 14.37 Percent Memory 
+        Database is at ec2-184-72-173-167.compute-1.amazonaws.com 
+        Hosting the following apps: koalacloud 
+        Current State: Preparing to run AppEngine apps if needed
 
 To terminate the AppScale instances, you can use the command appscale-terminate-instances.
 
-    $ appscale-terminate-instances --keyname appscaletest 
-    About to terminate instances spawned via ec2 with keyname 'appscaletest'... 
-    INSTANCE i-1d473077 running shutting-down 
-    INSTANCE i-19423573 running shutting-down 
+    $ appscale-terminate-instances --keyname appscaletest
+    About to terminate instances spawned via ec2 with keyname 'appscaletest'...
+    INSTANCE        i-1d473077      running shutting-down
+    INSTANCE        i-19423573      running shutting-down
     Terminated AppScale across 2 boxes.
 
 Alternatively you can use KOALA. :-)
