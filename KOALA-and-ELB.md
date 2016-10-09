@@ -2,7 +2,7 @@
 
 This tutorial is from August 2010.
 
-Before you start with KOALA using Amazon Elastic Load Balancing ([ELB](http://aws.amazon.com/elb/)) it is highly appreciated that you consult [this](https://github.com/christianbaun/koalacloud/wiki/Getting-Started) document that tells what you need to use KOALA at all and how to get your credentials inserted.
+Before you start with KOALA using Amazon Elastic Load Balancing ([ELB](http://aws.amazon.com/elb/)) it is highly appreciated that you consult [this](https://github.com/christianbaun/koalacloud/wiki/KOALA-and-EC2) document that tells what you need to use KOALA at all and how to get your credentials inserted.
 
 For using KOALA to interact with ELB you need access to the Amazon Web Services ([AWS](http://aws.amazon.com)) because up to now, no Private Cloud solution exists, that is API compatible with the ELB.
 
