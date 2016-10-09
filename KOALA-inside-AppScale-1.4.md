@@ -63,7 +63,7 @@ Start AppScale PaaS inside EC2 (this needs some time).
 
 The AppScale instances inside EC2 are started successfully.
 
-![AppScale startet](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial_koala_appscale14_0_amis_started.png)
+![AppScale started](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial_koala_appscale14_0_amis_started.png)
 
 This is the status page of AppScale where you can see the AppScale instances.
 
