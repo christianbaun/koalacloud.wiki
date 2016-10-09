@@ -171,7 +171,7 @@ In the **Volumes** window you can check which volumes are attached to which inst
 
 Inside the **Volumes** window you can also create snapshots of your volumes.
 
-![Crate snapshot](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial20_create_snapshot_volume.png)
+![Crate snapshot](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial20_create_snapshot.png)
 
 The snapshots can be checked and erased inside the **Snapshots** window.
 
