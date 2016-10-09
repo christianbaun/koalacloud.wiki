@@ -1,4 +1,4 @@
-This tutorial shows how KOALA can help you working with cloud services that are compatible to Amazons Simple Storage Service ([S3](http://aws.amazon.com/s3/)). S3 provides a web service based storage for applications. Several OpenSource IaaS projects provide the same functionality and implement the S3 API too.
+This tutorial from **August 2011* shows how KOALA can help you working with cloud services that are compatible to Amazons Simple Storage Service ([S3](http://aws.amazon.com/s3/)). S3 provides a web service based storage for applications. Several OpenSource IaaS projects provide the same functionality and implement the S3 API too.
 
 # First steps with the KOALA Cloud Manager and S3
 
