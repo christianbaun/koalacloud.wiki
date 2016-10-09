@@ -12,7 +12,8 @@ At first you neet do install the [AppScale Tools](https://github.com/AppScale/ap
 
 Pack the KOALA sourcecode into a tar.gz
 
-    $ cd koalacloud $ tar -cvzf koalacloud.tar.gz . --exclude=tutorial 
+    $ cd koalacloud 
+    $ tar -cvzf koalacloud.tar.gz . --exclude=tutorial 
     $ mv koalacloud.tar.gz ../
 
 Start AppScale PaaS inside EC2 (this needs some time).
@@ -22,7 +23,8 @@ Start AppScale PaaS inside EC2 (this needs some time).
 
     ... lots of output here ...
 
-    New secret key is secret {"machine"=>"ami-044fa56d", "keyname"=>"appscaletest", 
+    New secret key is ***secret***
+    {"machine"=>"ami-044fa56d", "keyname"=>"appscaletest", 
     "ips"=>"node-1--appengine:database:load_balancer:db_slave", "voldemortw"=>"2", 
     "replication"=>"2", "instance_type"=>"m1.large", "ec2_access_key"=>"1QHSHZGENHP57C0JK582", 
     "infrastructure"=>"ec2", "table"=>"voldemort", "min_images"=>"2", 
@@ -30,9 +32,7 @@ Start AppScale PaaS inside EC2 (this needs some time).
     "ec2_url"=>"https://us-east-1.ec2.amazonaws.com", "voldemortr"=>"2", 
     "keypath"=>"appscaletest.key", "hostname"=>"ec2-184-72-184-81.compute-1.amazonaws.com", 
     "max_images"=>"2"} 
-
     Head node successfully created at ec2-184-72-184-81.compute-1.amazonaws.com. 
-
     It is now starting up voldemort via the command line arguments given. 
     Generating certificate and private key 
     Copying over credentials for cloud 
@@ -41,10 +41,11 @@ Start AppScale PaaS inside EC2 (this needs some time).
 
     This AppScale instance is linked to an e-mail address giving it administrator privileges. 
     Enter your desired administrator e-mail address: baun@kit.edu
+
     The new administrator password must be at least six characters long and can include 
     non-alphanumeric characters. 
-    Enter your new password: **secret** 
-    Enter again to verify: **secret** 
+    Enter your new password: ***secret***
+    Enter again to verify: ***secret***
     Please wait for AppScale to prepare your machines for use. 
     Spawning up 1 virtual machines 
     Copying over needed files and starting the AppController on the other VMs 
@@ -109,21 +110,19 @@ This are the two AppScale instances inside EC2 that contain KOALA itself.
 You can check the AppScale instances also with the command appscale-describe-instances.
 
     $ appscale-describe-instances --keyname appscaletest 
-
     Status of node at ec2-184-72-184-81.compute-1.amazonaws.com: 
-    Currently using 6.8 Percent CPU and 10.27 Percent Memory 
-    Hard disk is 36 Percent full 
-    Is currently: load_balancer, shadow, db_master, zookeeper, login 
-    Database is at ec2-184-72-184-81.compute-1.amazonaws.com 
-    Current State: Preparing to run AppEngine apps if needed 
-    
+        Currently using 6.8 Percent CPU and 10.27 Percent Memory 
+        Hard disk is 36 Percent full 
+        Is currently: load_balancer, shadow, db_master, zookeeper, login 
+        Database is at ec2-184-72-184-81.compute-1.amazonaws.com 
+        Current State: Preparing to run AppEngine apps if needed 
     Status of node at ec2-75-101-177-34.compute-1.amazonaws.com: 
-    Currently using 3.4 Percent CPU and 9.74 Percent Memory 
-    Hard disk is 36 Percent full 
-    Is currently: load_balancer, db_slave, appengine 
-    Database is at ec2-75-101-177-34.compute-1.amazonaws.com 
-    Current State: Preparing to run AppEngine apps if needed 
-    Hosting the following apps: koalacloud
+        Currently using 3.4 Percent CPU and 9.74 Percent Memory 
+        Hard disk is 36 Percent full 
+        Is currently: load_balancer, db_slave, appengine 
+        Database is at ec2-75-101-177-34.compute-1.amazonaws.com 
+        Current State: Preparing to run AppEngine apps if needed 
+        Hosting the following apps: koalacloud
 
 To terminate the AppScale instances, you can use the command appscale-terminate-instances.
 
