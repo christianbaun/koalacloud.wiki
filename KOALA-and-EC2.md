@@ -55,4 +55,24 @@ EC2 itself has four regions (State: 2012) and with your AWS credentials you can 
 
 ![Available AWS regions](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial4_regions.png)
 
+## Availability Zones
 
+The **Zones** window gives you a table with the names and the status of the availability zones inside the region you are. For this example you can see we are using the EC2 US East region and inside this region are four (State: 2012) availability zones (**us-east-1a**, **us-east-1b**, **us-east-1c** and **us-east-1d**).
+
+![Availability Zones](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial8_availabilty_zones.png)
+
+## Keypairs
+
+To log into your instances, you need a keypair. The keypair consists of a pubic and a private key. The public key is stored inside your instances by the IaaS automatically. The private key need to be stored by yourself at your computer of a portable memory device. With the private key you can log into your instances without a passwort. Using passwords to log into instances is quite unsusual in the cloud. Using keypairs to login is the common way.
+
+If you don't already have a keypair inside the region you want to run instances, you need to create at least one.
+
+![Create keypair](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial7_keypair1.png)
+
+In this example a new keypair **new_key_useast** is created.
+
+![New keypair is created](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial7_keypair2_new_key.png)
+
+When the new keypair is created, a small window appears. Inside this window you can see the private key. You need to save this private key by yourself. Copy it into a new file and adjust the permissions for this file with **chmod 600 filename**.
+
+![Secret key](https://github.com/christianbaun/koalacloud/blob/master/tutorial/images/tutorial7_keypair3_secret_key.png)
