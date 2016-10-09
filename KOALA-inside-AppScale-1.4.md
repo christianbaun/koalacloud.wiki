@@ -12,7 +12,8 @@ At first you neet do install the [AppScale Tools](https://github.com/AppScale/ap
 
 Pack the KOALA sourcecode into a tar.gz
 
-`$ cd koalacloud $ tar -cvzf koalacloud.tar.gz . --exclude=tutorial $ mv koalacloud.tar.gz ../`
+    $ cd koalacloud $ tar -cvzf koalacloud.tar.gz . --exclude=tutorial 
+    $ mv koalacloud.tar.gz ../
 
 Start AppScale PaaS inside EC2 (this needs some time).
 
