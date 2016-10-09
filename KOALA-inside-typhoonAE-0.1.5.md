@@ -4,7 +4,7 @@ This tutorial shows how to start typhoonAE inside Ubuntu 9.04 (Jaunty Jackalope)
 
 # What typhoonAE is
 
-typhoonAE runs inside Xen or VMware instances and inside [Amazon EC2](http://aws.amazon.com/ec2/) instances too. The software consists of the App Engine SDK, some open source components to provide the App Engine functionalities and some Python scripts. Almost all services of Google’s App Engine are implemented, except incoming mail. The [typhoonAE Road Map](http://code.google.com/p/typhoonae/wiki/RoadMap) has more information about this.
+typhoonAE runs inside Xen or VMware instances and inside [Amazon EC2](http://aws.amazon.com/ec2/) instances too. The software consists of the App Engine SDK, some open source components to provide the App Engine functionalities and some Python scripts. Almost all services of Google’s App Engine are implemented, except incoming mail. The typhoonAE [Road Map](http://code.google.com/p/typhoonae/wiki/RoadMap) has more information about this.
 
 # Installation of typhoonAE and KOALA
 
@@ -42,7 +42,19 @@ Check if all typhoonAE services are up and running
 
 ./bin/supervisorctl
 
-ejabberd RUNNING pid 32625, uptime 0:59:20 intid RUNNING pid 32691, uptime 0:59:20 koalacloud:koalacloud_00 RUNNING pid 434, uptime 0:54:02 koalacloud:koalacloud_01 RUNNING pid 433, uptime 0:54:02 koalacloud:koalacloud_02 RUNNING pid 436, uptime 0:54:02 koalacloud:koalacloud_03 RUNNING pid 435, uptime 0:54:02 koalacloud_deferred_taskworker RUNNING pid 32685, uptime 0:59:20 koalacloud_taskworker RUNNING pid 32647, uptime 0:59:20 memcached RUNNING pid 32630, uptime 0:59:20 mongod RUNNING pid 32623, uptime 0:59:20 nginx RUNNING pid 32697, uptime 0:59:20 rabbitmq RUNNING pid 32624, uptime 0:59:20 ```
+    #./bin/supervisorctl
+    ejabberd                         RUNNING    pid 32625, uptime 0:59:20
+    intid                            RUNNING    pid 32691, uptime 0:59:20
+    koalacloud:koalacloud_00         RUNNING    pid 434, uptime 0:54:02
+    koalacloud:koalacloud_01         RUNNING    pid 433, uptime 0:54:02
+    koalacloud:koalacloud_02         RUNNING    pid 436, uptime 0:54:02
+    koalacloud:koalacloud_03         RUNNING    pid 435, uptime 0:54:02
+    koalacloud_deferred_taskworker   RUNNING    pid 32685, uptime 0:59:20
+    koalacloud_taskworker            RUNNING    pid 32647, uptime 0:59:20
+    memcached                        RUNNING    pid 32630, uptime 0:59:20
+    mongod                           RUNNING    pid 32623, uptime 0:59:20
+    nginx                            RUNNING    pid 32697, uptime 0:59:20
+    rabbitmq                         RUNNING    pid 32624, uptime 0:59:20
 
 Now, you can reach KOALA at http://localhost:8080
 
