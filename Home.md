@@ -6,8 +6,8 @@ Welcome to the KOALA Cloud Manager. These Wiki-Pages can help you with your firs
 
 KOALA...
 
-- is a software service that helps you working with your [Amazon Web Services](http://aws.amazon.com) (AWS) compatible cloud services. The AWS public cloud and private cloud services based on Eucalyptus, Nimbus or OpenNebula are supported. The storage services Google Storage and Host Europe Cloud Storage can be used with KOALA too.
-- runs inside the Google App Engine, AppScale and [typhoonAE](http://code.google.com/p/typhoonae/)
+- is a software service that helps you working with your [Amazon Web Services](http://aws.amazon.com) (AWS) compatible cloud services. The AWS public cloud and private cloud services based on [Eucalyptus](https://github.com/eucalyptus/eucalyptus), [Nimbus](https://github.com/nimbusproject/nimbus) or [OpenNebula](https://github.com/OpenNebula/one) are supported. The storage services [Google Storage](https://cloud.google.com/storage/) and Host Europe Cloud Storage (that offering is now defunct!) can be used with KOALA too.
+- runs inside the [Google App Engine](https://cloud.google.com/appengine/), [AppScale](https://github.com/AppScale/appscale) and [typhoonAE](http://code.google.com/p/typhoonae/)
 - is not a marketplace for cloud resources but it helps you working with cloud resources you have already access to
 - is Open Source and licensed according to the Apache License, Version 2.0
 - uses [boto](https://github.com/boto/boto), a Python interface to Amazon Web Services
