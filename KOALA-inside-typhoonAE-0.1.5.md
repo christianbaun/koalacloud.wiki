@@ -1,6 +1,6 @@
 KOALA can run inside a Private Cloud PaaS with [typhoonAE](http://code.google.com/p/typhoonae/).
 
-This tutorial shows how to start typhoonAE inside Ubuntu 9.04 (Jaunty Jackalope) and run KOALA inside typhoonAE.
+This tutorial from **August 2010** shows how to start typhoonAE inside Ubuntu 9.04 (Jaunty Jackalope) and run KOALA inside typhoonAE.
 
 # What typhoonAE is
 
