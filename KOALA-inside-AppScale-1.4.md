@@ -46,7 +46,8 @@ Start AppScale PaaS inside EC2 (this needs some time).
     Enter again to verify: **secret** 
     Please wait for AppScale to prepare your machines for use. 
     Spawning up 1 virtual machines 
-    Copying over needed files and starting the AppController on the other VMs Starting up memcached 
+    Copying over needed files and starting the AppController on the other VMs 
+    Starting up memcached 
     Starting up Load Balancer 
     Run instances: UserAppServer is at ec2-184-72-184-81.compute-1.amazonaws.com
 
