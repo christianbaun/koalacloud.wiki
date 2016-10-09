@@ -125,9 +125,11 @@ You can check the AppScale instances also with the command appscale-describe-ins
 
 To terminate the AppScale instances, you can use the command appscale-terminate-instances.
 
-    $ appscale-terminate-instances --infrastructure ec2 --keyname appscaletest Not backing up data.
+    $ appscale-terminate-instances --infrastructure ec2 --keyname appscaletest 
+    Not backing up data.
 
-    About to terminate instances spawned via ec2 with keyname 'appscaletest'... Terminated AppScale in cloud deployment. 
+    About to terminate instances spawned via ec2 with keyname 'appscaletest'... 
+    Terminated AppScale in cloud deployment. 
 
 Alternatively you can use KOALA. :-)
 
