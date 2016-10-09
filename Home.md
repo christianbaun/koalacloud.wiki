@@ -6,7 +6,7 @@ Welcome to the KOALA Cloud Manager. These Wiki-Pages can help you with your firs
 
 KOALA...
 
-- is a software service that helps you working with your Amazon Web Services (AWS) compatible cloud services. The AWS public cloud and private cloud services based on Eucalyptus, Nimbus or OpenNebula are supported. The storage services Google Storage and Host Europe Cloud Storage can be used with KOALA too.
+- is a software service that helps you working with your [Amazon Web Services](http://aws.amazon.com) (AWS) compatible cloud services. The AWS public cloud and private cloud services based on Eucalyptus, Nimbus or OpenNebula are supported. The storage services Google Storage and Host Europe Cloud Storage can be used with KOALA too.
 - runs inside the Google App Engine, AppScale and [typhoonAE](http://code.google.com/p/typhoonae/)
 - is not a marketplace for cloud resources but it helps you working with cloud resources you have already access to
 - is Open Source and licensed according to the Apache License, Version 2.0
@@ -18,11 +18,11 @@ KOALA...
 
 KOALA stands for **K**arlsruhe **O**pen **A**pplication (for) c**L**oud **A**dministration.
 
-But the main reason for the name KOALA is, that it's easy to memorize. Furthermore Koalas like Eucalyptus.
+But the main reason for the name [KOALA](http://en.wikipedia.org/wiki/Koala) is, that it's easy to memorize. Furthermore Koalas like Eucalyptus.
 
 Implemented features:
 
-- import credentials for Amazon AWS, Eucalyptus, Nimbus and OpenNebula services and infrastructures
+- import credentials for [Amazon AWS](http://aws.amazon.com), [Eucalyptus](https://github.com/eucalyptus/eucalyptus), [Nimbus](https://github.com/nimbusproject/nimbus) and [OpenNebula](https://github.com/OpenNebula/one) services and infrastructures
 - switch active region
 - check availability zones
 - create and erase security groups and create and erase rules inside security groups
